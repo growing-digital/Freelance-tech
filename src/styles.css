@@ -2026,14 +2026,14 @@ img {
     width: 100%;
   }
 
-  .footer-inner {
+  /* .footer-inner {
     gap: 20px;
   }
 
   .footer-bottom {
     flex-direction: column;
     gap: 12px;
-  }
+  } */
 
   .whatsapp-float {
     right: 17px;
@@ -2231,3 +2231,59 @@ img {
   .product-card { min-height: 320px; padding: 24px; }
 }
 
+/* FOOTER SOCIAL ICONS */
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-socials a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #77727e;
+  background: #f7f5fa;
+  border: 1px solid #ebe7f0;
+  border-radius: 50%;
+  transition: all 0.35s ease;
+}
+
+.footer-socials a:hover {
+  color: #ffffff;
+  background: #7900e8;
+  border-color: #7900e8;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(121, 0, 232, 0.2);
+}
+
+.footer-socials a svg {
+  transition: transform 0.3s ease;
+}
+
+.footer-socials a:hover svg {
+  transform: scale(1.12);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .footer-socials {
+    margin-top: 5px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}

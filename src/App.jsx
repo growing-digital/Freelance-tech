@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-
+import { Instagram, Facebook, Linkedin } from "lucide-react";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -1003,34 +1003,62 @@ I look forward to hearing from you.
 
 
       {/* FOOTER */}
-      <footer className="footer">
-        <div className="section-wrap footer-inner">
-          <a className="brand footer-brand" href="#home">
-            <img src="/freelance-tech-logo.webp" alt="" />
+     <footer className="footer">
+  <div className="section-wrap footer-inner">
+    <a className="brand footer-brand" href="#home">
+      <img src="/freelance-tech-logo.webp" alt="Freelance Tech" />
 
-            <span>
-              freelance
-              <span className="brand-accent">tech</span>
-              <small>IDEAS INTO DIGITAL REALITY</small>
-            </span>
-          </a>
+      <span>
+        freelance
+        <span className="brand-accent">tech</span>
+        <small>IDEAS INTO DIGITAL REALITY</small>
+      </span>
+    </a>
 
-          <p>Thoughtful technology for what comes next.</p>
+    <p>Thoughtful technology for what comes next.</p>
 
-          <a href="#home" className="back-top">
-            BACK TO TOP <MoveUpRight size={14} />
-          </a>
-        </div>
+    <div className="footer-socials">
+      <a
+        href="https://www.instagram.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram"
+      >
+        <Instagram size={19} />
+      </a>
 
-        <div className="section-wrap footer-bottom">
-          <span>
-            © {new Date().getFullYear()} Freelance Tech. All rights reserved.
-          </span>
+      <a
+        href="https://www.facebook.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Facebook"
+      >
+        <Facebook size={19} />
+      </a>
 
-          <span>Madurai · Tamil Nadu · India</span>
-        </div>
-      </footer>
+      <a
+        href="https://www.linkedin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+      >
+        <Linkedin size={19} />
+      </a>
+    </div>
 
+    <a href="#home" className="back-top">
+      BACK TO TOP <MoveUpRight size={14} />
+    </a>
+  </div>
+
+  <div className="section-wrap footer-bottom">
+    <span>
+      © {new Date().getFullYear()} Freelance Tech. All rights reserved.
+    </span>
+
+    <span>Madurai · Tamil Nadu · India</span>
+  </div>
+</footer>
       {/* FLOATING WHATSAPP BUTTON */}
       <a
         className="whatsapp-float"
