@@ -1,7 +1,8 @@
 
+
 import React, { useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Instagram, Facebook, Linkedin } from "lucide-react";
+
 import {
   ArrowUpRight,
   ArrowRight,
@@ -16,7 +17,11 @@ import {
   MessageCircle,
   Receipt,
   Palette,
-  ShoppingBag
+  ShoppingBag,
+  Instagram,
+  Facebook,
+  Linkedin,
+  MapPin
 } from "lucide-react";
 
 const WHATSAPP_NUMBER = "919994735573";
@@ -1003,62 +1008,98 @@ I look forward to hearing from you.
 
 
       {/* FOOTER */}
-     <footer className="footer">
-  <div className="section-wrap footer-inner">
-    <a className="brand footer-brand" href="#home">
-      <img src="/freelance-tech-logo.webp" alt="Freelance Tech" />
+    
+<footer className="footer" id="footer">
+  <div className="footer-main section-wrap">
 
-      <span>
-        freelance
-        <span className="brand-accent">tech</span>
-        <small>IDEAS INTO DIGITAL REALITY</small>
-      </span>
-    </a>
-
-    <p>Thoughtful technology for what comes next.</p>
-
-    <div className="footer-socials">
-      <a
-        href="https://www.instagram.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Instagram"
-      >
-        <Instagram size={19} />
+    {/* BRAND */}
+    <div className="footer-column footer-brand-column">
+      <a className="brand footer-brand" href="#home">
+        <img src="/freelance-tech-logo.webp" alt="Freelance Tech" />
+        <span>
+          freelance<span className="brand-accent">tech</span>
+          <small>IDEAS INTO DIGITAL REALITY</small>
+        </span>
       </a>
 
-      <a
-        href="https://www.facebook.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Facebook"
-      >
-        <Facebook size={19} />
-      </a>
+      <p className="footer-description">
+        Thoughtful technology for what comes next.
+        We turn creative ideas into meaningful digital experiences.
+      </p>
 
-      <a
-        href="https://www.linkedin.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn"
-      >
-        <Linkedin size={19} />
+      <div className="footer-socials">
+        <a href="https://www.instagram.com/_freelancetech_?bqrl=MWh1amV1ODhmNGFwYg==/" target="_blank"
+          rel="noopener noreferrer" aria-label="Instagram">
+          <Instagram size={18} />
+        </a>
+        <a href="https://www.facebook.com/" target="_blank"
+          rel="noopener noreferrer" aria-label="Facebook">
+          <Facebook size={18} />
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank"
+          rel="noopener noreferrer" aria-label="LinkedIn">
+          <Linkedin size={18} />
+        </a>
+      </div>
+    </div>
+
+    {/* QUICK LINKS */}
+    <div className="footer-column">
+      <h4>Explore</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#products">Our Products</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    {/* PRODUCTS */}
+    <div className="footer-column">
+      <h4>Our Products</h4>
+      <a href="https://vexainvoice.vexatech.in"
+        target="_blank" rel="noopener noreferrer">
+        Vexa Invoice <ArrowUpRight size={13} />
+      </a>
+      <a href="https://varnam.vexatech.in"
+        target="_blank" rel="noopener noreferrer">
+        Varnam <ArrowUpRight size={13} />
+      </a>
+      <a href="https://grab2go.in"
+        target="_blank" rel="noopener noreferrer">
+        Grab2Go <ArrowUpRight size={13} />
       </a>
     </div>
 
-    <a href="#home" className="back-top">
-      BACK TO TOP <MoveUpRight size={14} />
-    </a>
+    {/* CONTACT */}
+    <div className="footer-column footer-contact">
+      <h4>Let's Connect</h4>
+      <p>Have an idea? Let's build something great together.</p>
+      <a href="#contact" className="footer-contact-link">
+        Start a conversation <MoveUpRight size={15} />
+      </a>
+    </div>
+
   </div>
 
-  <div className="section-wrap footer-bottom">
-    <span>
-      © {new Date().getFullYear()} Freelance Tech. All rights reserved.
-    </span>
+  {/* BOTTOM BAR */}
+  <div className="footer-bottom">
+    <div className="section-wrap footer-bottom-inner">
+      <span>
+        © {new Date().getFullYear()} Freelance Tech. All rights reserved.
+      </span>
 
-    <span>Madurai · Tamil Nadu · India</span>
+      <span className="footer-location">
+        <MapPin size={14} />
+        Madurai · Tamil Nadu · India
+      </span>
+
+      <a href="#home" className="back-top">
+        BACK TO TOP <MoveUpRight size={14} />
+      </a>
+    </div>
   </div>
 </footer>
+
       {/* FLOATING WHATSAPP BUTTON */}
       <a
         className="whatsapp-float"
